@@ -28,3 +28,7 @@
 *More coming soon — maybe a website, maybe a secret lair... who knows? 😈*
 
 ---
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Mawlaz01&theme=dark&hide_border=false" alt="GitHub Streak Stats" />
+</p>

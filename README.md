@@ -1,5 +1,6 @@
-# 👋 Hi there! I'm Mawlaz
-### 🧒 A kid from Sampang — and yes... **I am KIRA** ⚡️
+# Hi, I'm Mawlaz 👋
+
+**Aspiring Developer & Tech Enthusiast based in Sampang, Indonesia 🇮🇩**
 
 <div align="center">
   <img height="160" src="https://i.giphy.com/EcnAlQcGnZq9y.webp" alt="Cool Animation"/>
@@ -8,24 +9,17 @@
 
 ---
 
-## 🚀 About Me
+### About Me
 
-- 🏡 From Sampang, Madura 🇮🇩  
-- 💡 I'm creative, curious, and love exploring cool stuff  
-- 🕵️ Identity: Secret... but you can call me **KIRA**  
-- 🎮 Hobbies: Coding (a bit!), watching anime, and being a mastermind  
-
----
-
-## 💬 Quote of the Day  
-> *"In this world, there are very few who actually trust each other."*  
-> — **KIRA**
+- 📍 **Location:** Sampang, Madura, Indonesia
+- 💻 **Focus:** Learning programming and exploring software development
+- 🌱 **Mindset:** Curious, creative, and always eager to build practical projects
 
 ---
 
-## 🔗 Let's Connect (soon...)
+### Connect
 
-*More coming soon — maybe a website, maybe a secret lair... who knows? 😈*
+*Currently working on a few projects — personal website coming soon.*
 
 ---
 
